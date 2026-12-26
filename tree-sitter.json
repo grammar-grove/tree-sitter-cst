@@ -14,8 +14,7 @@
   "metadata": {
     "description": "CST grammar for tree-sitter",
     "links": {
-      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-cst",
-      "funding": "https://github.com/sponsors/ObserverOfTime"
+      "repository": "https://github.com/grammar-grove/tree-sitter-cst"
     },
     "version": "0.1.0",
     "license": "MIT",
@@ -24,7 +23,6 @@
         "name": "ObserverOfTime",
         "email": "chronobserver@disroot.org"
       }
-    ],
-    "namespace": "io.github.tree-sitter-grammars"
+    ]
   }
 }
